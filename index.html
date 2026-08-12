@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1 style="text-align: center;">Task Assignment Form</h1>
+
+    <hr>
+
+    <p><label for="name">Employee Name:</label></p>
+    <input type="text" placeholder="First Name" id="name">
+
+    <input type="text" placeholder="Last Name" id="name">
+
+    <p>Manager Name</p>
+    <input type="text" placeholder="First Name" id="name">
+
+    <input type="text" placeholder="Last Name" id="name">
+
+    <p>Task</p>
+    <input type="text" placeholder="Task" id="task">
+
+    <p>Task ID</p>
+    <input type="text" placeholder="ex: 3" id="task-id">
+
+    <p>Status</p>
+    <input name="status" type="radio" id="pending" value="pending">
+
+    <label for="pending">Not Started</label>
+
+    <input name="status" type="radio" id="in-progress" value="in-progress">
+
+    <label for="in-progress">In Progress</label>
+
+    <input name="status" type="radio" id="done" value="completed">
+
+    <label for="done">Done</label>
+
+    <input name="status" type="radio" id="awaiting-feedback" value="awaiting-feedback">
+
+    <label for="awaiting-feedback">Awaiting Feedback</label>
+
+    <p>Additional Notes</p>
+    <textarea name="notes" id="notes" cols="30" rows="10" class="textarea"></textarea>
+
+    <p>Instructions</p>
+    <textarea name="instructions" id="instructions" cols="30" rows="10" class="textarea"></textarea>
+<br>
+    <button type="submit">Submit</button>
+</body>
+
+</html>
